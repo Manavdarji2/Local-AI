@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+motor
+langchain
+langchain-community
+pydantic
+python-dotenv
+PyPDF2
+python-docx
+langchain-ollama
+python-multipart
+chromadb
+ddgs
